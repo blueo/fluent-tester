@@ -1,0 +1,19 @@
+name: fluent-tester
+type: silverstripe
+docroot: .
+php_version: "8.4"
+webserver_type: apache-fpm
+xdebug_enabled: false
+additional_hostnames: []
+additional_fqdns: []
+database:
+    type: mysql
+    version: "8.0"
+upload_dirs:
+    - public/assets
+use_dns_when_possible: true
+timezone: Pacific/Auckland
+composer_version: "2"
+disable_settings_management: false
+web_environment: []
+nodejs_version: "20.0.0"

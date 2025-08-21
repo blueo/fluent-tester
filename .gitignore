@@ -1,0 +1,11 @@
+/.graphql-generated/
+/public/_graphql/
+/silverstripe-cache/
+/.env
+/vendor/
+/themes/startup-theme/
+/_resources/
+/public/_resources/
+/.ddev/*
+!/.ddev/config.yaml
+.vscode

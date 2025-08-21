@@ -1,0 +1,13 @@
+---
+Name: myproject
+---
+SilverStripe\Core\Manifest\ModuleManifest:
+  project: app
+
+---
+Name: app_extensions
+After: '#versionedfiles'
+---
+SilverStripe\Assets\File:
+  extensions:
+    - TractorCow\Fluent\Extension\FluentVersionedExtension
